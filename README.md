@@ -1,15 +1,15 @@
 # ✨ SentiGlow AI – Sentiment Analysis Web Application
 
-**SentiGlow AI** is a Machine Learning-based web application that analyzes the sentiment of user-provided text, such as reviews, feedback, opinions, and messages. It predicts whether the entered text expresses a **Positive, Negative, or Neutral** sentiment.
+**SentiGlow AI** is a Machine Learning-based web application that analyzes the sentiment of user-provided text, such as reviews, feedback, opinions, and messages. It predicts **Positive** or **Negative** sentiment and displays **Neutral** when the model is uncertain or the input has no recognized words.
 
 The application uses Natural Language Processing (NLP) techniques and a trained Machine Learning model to understand text and generate sentiment predictions with confidence insights.
 
-Its soft pastel glassmorphism interface, dreamy pink color palette, smooth animations, and interactive elements provide a modern and user-friendly experience.
+The responsive web interface uses a pastel color palette and includes interactive examples to demonstrate predictions.
 
 ## 🌸 Features
 
-- **Instant Sentiment Analysis:** Predicts Positive, Negative, or Neutral sentiment.
-- **Works on Any Text:** Accepts restaurant reviews, movie reviews, customer feedback, product reviews, and general messages.
+- **Instant Sentiment Analysis:** Predicts Positive or Negative sentiment, with a Neutral fallback.
+- **Text Input:** Accepts restaurant reviews, movie reviews, customer feedback, product reviews, and general messages.
 - **Confidence Insights:** Displays prediction confidence to help users understand the model's output.
 - **Sample Reviews:** Includes predefined positive, negative, neutral, and movie review examples.
 - **Interactive Interface:** Includes animated elements, glassmorphism cards, shadows, and smooth effects.
@@ -33,7 +33,18 @@ Experience SentiGlow AI live:
 | Scikit-learn | Machine Learning model and vectorization |
 | Pandas | Data handling |
 | NumPy | Numerical operations |
-| Streamlit | Web application interface |
+| Flask | Web application backend |
+| TF-IDF | Text feature extraction |
+| NLTK | Text preprocessing |
+
+## Model and preprocessing
+
+- **Classifier:** Multinomial Naive Bayes (binary positive/negative classification).
+- **Vectorizer:** Fitted TF-IDF vectorizer with 5,000 features.
+- **Preprocessing:** Lowercasing, HTML/URL removal, letters-only filtering, English stopword removal and WordNet lemmatization.
+- **Neutral fallback:** The application defaults to a 0.60 confidence threshold. Below that threshold, or when no words are recognized, it displays Neutral rather than a separate trained class.
+
+The repository does not document held-out evaluation scores. Predictions are estimates and may be inaccurate for sarcasm, mixed sentiment or unfamiliar text.
 
 ## 📂 Project Structure
 
