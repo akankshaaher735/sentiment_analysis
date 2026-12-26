@@ -1,4 +1,4 @@
-# ✨ SentiGlow AI – Sentiment Analysis Web Application
+#SentiGlow AI — NLP-based sentiment analysis using TF-IDF and Naive Bayes.
 
 **SentiGlow AI** is a Machine Learning-based web application that analyzes the sentiment of user-provided text, such as reviews, feedback, opinions, and messages. It predicts **Positive** or **Negative** sentiment and displays **Neutral** when the model is uncertain or the input has no recognized words.
 
