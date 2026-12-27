@@ -6,6 +6,10 @@ The application uses Natural Language Processing (NLP) techniques and a trained 
 
 The responsive web interface uses a pastel color palette and includes interactive examples to demonstrate predictions.
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## 🌸 Features
 
 - **Instant Sentiment Analysis:** Predicts Positive or Negative sentiment, with a Neutral fallback.
